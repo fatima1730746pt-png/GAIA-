@@ -1,0 +1,5 @@
+services:
+  postgres:
+    # Bind Postgres data to a host directory to make backups and persistence explicit.
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
